@@ -1,0 +1,12 @@
+﻿Test_ID,Test,Actual,Expected,Result
+DQ-01,Raw rows = clean + duplicates + exceptions,1550,1550,PASS
+DQ-02,Clean IDs are unique,1497,1497,PASS
+DQ-03,Missing required cells,0,0,PASS
+DQ-04,Commercial range violations,0,0,PASS
+DQ-05,Location mapping mismatches,0,0,PASS
+DQ-06,Product/category mismatches,0,0,PASS
+DQ-07,Approved sales rep exceptions,0,0,PASS
+DQ-08,Review evidence consumed,84,84,PASS
+DQ-09,Gross less discounts equals net,91281537.5,91281537.5,PASS
+DQ-10,Revenue rollup by category,91281537.5,91281537.5,PASS
+DQ-11,Revenue rollup by state,91281537.5,91281537.5,PASS
