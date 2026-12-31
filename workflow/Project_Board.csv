@@ -1,0 +1,13 @@
+﻿Task_ID,Title,Milestone,Priority,Status,Owner,Depends_on,Evidence
+TASK-01,Project Initialization & Repository Setup,Day 1,High,Backlog,Unassigned,,README + raw + BRD
+TASK-02,Business Requirement Review,Day 1,High,Backlog,Unassigned,TASK-01,BRD and clarified requirements
+TASK-03,Data Understanding & Profiling,Day 1,High,Backlog,Unassigned,TASK-02,Data_Quality_Audit.xlsx
+TASK-04,Data Cleaning,Day 2,High,Backlog,Unassigned,TASK-03,Cleaning_Log.csv + Exceptions_Register.csv
+TASK-05,Data Transformation,Day 2,Medium,Backlog,Unassigned,TASK-04,Clean_Sales.csv + KPI spec
+TASK-06,KPI Calculation,Day 3,High,Backlog,Unassigned,TASK-05,Analysis and KPI calculations
+TASK-07,Exploratory Data Analysis,Day 3,Medium,Backlog,Unassigned,TASK-06,Analysis summaries
+TASK-08,Interactive Dashboard Development,Day 4,High,Backlog,Unassigned,TASK-07,Final workbook + screenshot
+TASK-09,Testing & Validation,Day 4,High,Backlog,Unassigned,TASK-08,Validation evidence + UAT
+TASK-10,Business Insights & Recommendations,Day 4,Medium,Backlog,Unassigned,TASK-09,Final_Project_Report.pdf
+TASK-11,Project Documentation,Day 5,Medium,Backlog,Unassigned,TASK-10,README and docs
+TASK-12,Final Project Review & Handover,Day 5,High,Backlog,Unassigned,TASK-11,PR and approval
