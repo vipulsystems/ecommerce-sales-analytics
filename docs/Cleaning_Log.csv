@@ -1,0 +1,450 @@
+﻿Source_Excel_Row,Order_ID,Field,Before,After,Rule,Evidence
+4,ORD1687,State,Delhi,Goa,R07 City and region agree; conflicting state corrected from master,Location_Master; source corroboration
+6,ORD1671,Quantity,3 units,3,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+7,ORD1630,Order_Date,13/08/2024,2024-08-13,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+8,ORD1716,State,MH,Maharashtra,R07 City and state agree; map region from master,Location_Master; source corroboration
+15,ORD1875,City,,Indore,R07 State and region agree; unique city in case-study master,Location_Master; source corroboration
+16,ORD1876,Order_Date,2025-02-21,2025-02-21,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+21,ORD1118,Unit_Price,"₹43,350",43350.0,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+30,ORD2256,Discount_%,0.12,12.0,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+31,ORD1122,State,RJ,Rajasthan,R07 City and state agree; map region from master,Location_Master; source corroboration
+37,ORD1441,Quantity,-3,3,R03 verified correction,Order_Review
+39,ORD1136,Region,West,East,R07 City and state agree; map region from master,Location_Master; source corroboration
+40,ORD1096,City,GUWAHATI,Guwahati,R07 City and state agree; map region from master,Location_Master; source corroboration
+50,ORD2240,Order_Date,31/02/2025,2025-10-30,R03 verified correction,Order_Review
+58,ORD2148,Customer_Name,,Smart Mart,R03 verified correction,Order_Review
+60,ORD2224,Category,,Electronics,R05 category mapping,Product_Master
+61,ORD1089,Quantity,2 units,2,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+62,ORD1086,Sales_Rep,SNEHA KAPOOR,Sneha Kapoor,R06 approved rep,Employees
+65, ord1602 ,Order_ID, ord1602 ,ORD1602,R02 normalize ID,Raw_Sales
+66,ORD1575,Customer_Name,East	Electronics,East Electronics,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+68,ORD1794,City,,Indore,R07 State and region agree; unique city in case-study master,Location_Master; source corroboration
+69,ORD1625,Unit_Price,"₹46,700",46700.0,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+72,ORD1674,Category,,Appliances,R05 category mapping,Product_Master
+80,ORD2049,Discount_%,-,15,R03 verified correction,Order_Review
+81,ORD1115,State,  Karnataka ,Karnataka,R07 City and state agree; map region from master,Location_Master; source corroboration
+85,ORD1407,Unit_Price,"INR 17,450",17450.0,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+86,ORD1550,Discount_%,-,7,R03 verified correction,Order_Review
+92,ORD2268,ROW,Exact repeated record,Excluded,R01 exact duplicate,Raw_Sales identical row
+103,ORD2104,Category,Electroncs,Electronics,R05 category mapping,Product_Master
+108,ORD1725,Unit_Price,N/A,31050,R03 verified correction,Order_Review
+110,ORD1076,Region,North,West,R07 City and state agree; map region from master,Location_Master; source corroboration
+111,ORD1693,Unit_Price,N/A,51850,R03 verified correction,Order_Review
+114,ORD1847,State,GA,Goa,R07 City and state agree; map region from master,Location_Master; source corroboration
+117,ORD2105,Category,Electroncs,Electronics,R05 category mapping,Product_Master
+118,ORD1493,State,Delhi,Goa,R07 City and region agree; conflicting state corrected from master,Location_Master; source corroboration
+119,ORD1628,ROW,Exact repeated record,Excluded,R01 exact duplicate,Raw_Sales identical row
+121,ORD1194,State,,Gujarat,R07 City and region agree; fill missing state,Location_Master; source corroboration
+134,ORD1761,Quantity,,4,R03 verified correction,Order_Review
+136,ORD2213,City,,Kolkata,R07 State and region agree; unique city in case-study master,Location_Master; source corroboration
+137,ORD1503,Quantity,1 pcs,1,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+144,ord1669,Order_ID,ord1669,ORD1669,R02 normalize ID,Raw_Sales
+156,ORD1992,Order_Date,09-Nov-2025,2025-11-09,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+157,ORD1859,Order_Date,31/02/2025,2025-01-17,R03 verified correction,Order_Review
+165,ORD1706,Category,,Electronics,R05 category mapping,Product_Master
+171,ORD2140,Quantity,9 units,9,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+180,ORD2117,Discount_%,-,15,R03 verified correction,Order_Review
+181,ORD2425,State,BR,Bihar,R07 City and state agree; map region from master,Location_Master; source corroboration
+183,ORD2420,Unit_Price,"₹1,250",1250.0,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+184,ORD1273,Customer_Name,Tech	Bazaar,Tech Bazaar,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+187,ORD2056,Quantity,3 pcs,3,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+189,ORD2155,Sales_Rep,ANITA NAIR,Anita Nair,R06 approved rep,Employees
+191, ord1460 ,Order_ID, ord1460 ,ORD1460,R02 normalize ID,Raw_Sales
+194,ORD2381,Discount_%,10%,10.0,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+205,ORD2342,State,BR,Bihar,R07 City and state agree; map region from master,Location_Master; source corroboration
+206,ORD2333,Category,Furnture,Furniture,R05 category mapping,Product_Master
+217,ORD1371,Discount_%,-,15,R03 verified correction,Order_Review
+222,ORD1114,City, Kochi  ,Kochi,R07 City and state agree; map region from master,Location_Master; source corroboration
+223,ORD2194,Unit_Price,0,9400,R03 verified correction,Order_Review
+225,ORD2065,Quantity,-1,1,R03 verified correction,Order_Review
+226,ORD1961,Order_Date,,2025-11-02,R03 verified correction,Order_Review
+229,ORD1338,Region,South,North,R07 City and state agree; map region from master,Location_Master; source corroboration
+231,ORD1653,Customer_Name,,Prime Electronics,R03 verified correction,Order_Review
+234,ORD1810,City,Bangalore,Bengaluru,R07 City and state agree; map region from master,Location_Master; source corroboration
+238,ORD2251,ROW,Exact repeated record,Excluded,R01 exact duplicate,Raw_Sales identical row
+241,ORD1735,Sales_Rep,Rahul Sharma,Rahul Sharma,R06 approved rep,Employees
+245,ORD2054,Category,furniture,Furniture,R05 category mapping,Product_Master
+247,ORD2078,Sales_Rep,Rahul Sharma,Rahul Sharma,R06 approved rep,Employees
+251,ORD2442,Quantity,4 pcs,4,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+254,ORD1885,Discount_%,125,10,R03 verified correction,Order_Review
+262,ORD1723,Discount_%,5%,5.0,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+263,ORD1418,Unit_Price,0,4500,R03 verified correction,Order_Review
+267,ORD1314,ROW,Exact repeated record,Excluded,R01 exact duplicate,Raw_Sales identical row
+269,ORD2271,State,Delhi,Telangana,R07 City and region agree; conflicting state corrected from master,Location_Master; source corroboration
+273,ORD1870,State,MP,Madhya Pradesh,R07 City and state agree; map region from master,Location_Master; source corroboration
+274,ORD2274,State,Delhi,Karnataka,R07 City and region agree; conflicting state corrected from master,Location_Master; source corroboration
+275,ORD1271,Customer_Name,Prime	Tech,Prime Tech,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+280,ORD2070,Quantity,,6,R03 verified correction,Order_Review
+282,ORD1832,ROW,Exact repeated record,Excluded,R01 exact duplicate,Raw_Sales identical row
+284,ORD1957,Order_Date,11/08/2025,2025-08-11,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+289,ORD2095,Customer_Name,Alpha	Retail,Alpha Retail,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+290,ORD1484,Quantity,9 pcs,9,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+291,ORD1504,Quantity,4 pcs,4,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+292,ORD1772,Quantity,-2,2,R03 verified correction,Order_Review
+293,ORD1174,State,,Karnataka,R07 City and region agree; fill missing state,Location_Master; source corroboration
+300, ord1731 ,Order_ID, ord1731 ,ORD1731,R02 normalize ID,Raw_Sales
+301,ORD1777,City,,New Delhi,R07 State and region agree; unique city in case-study master,Location_Master; source corroboration
+304,ORD2338,Category,,Appliances,R05 category mapping,Product_Master
+310,ORD1309,Sales_Rep,rahul sharma,Rahul Sharma,R06 approved rep,Employees
+312,ORD1225,Order_Date,02-Sep-2024,2024-09-02,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+313,ORD1142,Quantity,8 units,8,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+315,ORD1068,City,chennai,Chennai,R07 City and state agree; map region from master,Location_Master; source corroboration
+318,ORD2489,Region,North,West,R07 City and state agree; map region from master,Location_Master; source corroboration
+322,ORD1369,City,Panjim,Panaji,R07 City and state agree; map region from master,Location_Master; source corroboration
+324,ORD2015,City,Panjim,Panaji,R07 City and state agree; map region from master,Location_Master; source corroboration
+327,ORD1661,Category,Electroncs,Electronics,R05 category mapping,Product_Master
+328,ORD1430,Category,,Electronics,R05 category mapping,Product_Master
+339,ORD2174,City,,Bengaluru,R07 State and region agree; unique city in case-study master,Location_Master; source corroboration
+353,ORD1584,Order_Date,12/08/2024,2024-08-12,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+355,ORD2269,Order_Date,,2025-08-26,R03 verified correction,Order_Review
+357,ORD1463,Order_Date,2024-10-09,2024-10-09,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+359,ORD2158,Region,West,East,R07 City and state agree; map region from master,Location_Master; source corroboration
+364,ORD2397,Quantity,,4,R03 verified correction,Order_Review
+374,ORD1335,Category,,Electronics,R05 category mapping,Product_Master
+376,ORD1094,Discount_%,125,10,R03 verified correction,Order_Review
+377,ORD1711,Unit_Price,0,62900,R03 verified correction,Order_Review
+382,ORD1140,State,,Maharashtra,R07 City and region agree; fill missing state,Location_Master; source corroboration
+384,ORD2419,ROW,Exact repeated record,Excluded,R01 exact duplicate,Raw_Sales identical row
+386,ORD1747,Region,South,North,R07 City and state agree; map region from master,Location_Master; source corroboration
+389,ORD2188,Discount_%,12%,12.0,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+394,ORD1277,City, Kochi  ,Kochi,R07 City and state agree; map region from master,Location_Master; source corroboration
+397,ORD1304,Quantity,-3,3,R03 verified correction,Order_Review
+403,ORD1183,Discount_%,125,12,R03 verified correction,Order_Review
+407,ORD2337,Category,electronics,Electronics,R05 category mapping,Product_Master
+420,ORD2210,Discount_%,0.12,12.0,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+423,ORD2144,City,Bombay,Mumbai,R07 City and state agree; map region from master,Location_Master; source corroboration
+427,ORD1900,Sales_Rep,  Sneha Kapoor ,Sneha Kapoor,R06 approved rep,Employees
+431,ORD2316,Unit_Price,"INR 11,800",11800.0,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+437,ORD1318,ROW,Exact repeated record,Excluded,R01 exact duplicate,Raw_Sales identical row
+439,ORD2480,Order_Date,05-Nov-2025,2025-11-05,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+440,ORD1254,ROW,Exact repeated record,Excluded,R01 exact duplicate,Raw_Sales identical row
+445,ORD1539,City,bhubaneswar,Bhubaneswar,R07 City and state agree; map region from master,Location_Master; source corroboration
+448,ORD2457,Order_Date,,2025-01-28,R03 verified correction,Order_Review
+449,ORD1421,Category,Appliences,Appliances,R05 category mapping,Product_Master
+453,ORD1429,Quantity,-9,9,R03 verified correction,Order_Review
+454,ORD1560,Customer_Name,,Urban Bazaar,R03 verified correction,Order_Review
+465,ORD2473,Unit_Price,"INR 7,600",7600.0,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+469,ORD1326,Unit_Price,"INR 11,150",11150.0,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+474,ORD2293,State,TS,Telangana,R07 City and state agree; map region from master,Location_Master; source corroboration
+476,ORD2082,Discount_%,15%,15.0,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+483,ORD1726,Category,Furnture,Furniture,R05 category mapping,Product_Master
+486,ORD1252,Quantity,5 pcs,5,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+490,ORD1203,City,,Guwahati,R07 State and region agree; unique city in case-study master,Location_Master; source corroboration
+492,ORD1297,Discount_%,0.1,10.0,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+498,ORD1102,State,,West Bengal,R07 City and region agree; fill missing state,Location_Master; source corroboration
+503,ORD1303,State,WB,West Bengal,R07 City and state agree; map region from master,Location_Master; source corroboration
+510,ORD1163,Discount_%,125,5,R03 verified correction,Order_Review
+521,ORD1060,ROW,Exact repeated record,Excluded,R01 exact duplicate,Raw_Sales identical row
+522,ORD2490,State,,Kerala,R07 City and region agree; fill missing state,Location_Master; source corroboration
+528,ORD1920,Discount_%,0.05,5.0,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+532,ORD1823,State,DL,Delhi,R07 City and state agree; map region from master,Location_Master; source corroboration
+535,ORD2278,State,OD,Odisha,R07 City and state agree; map region from master,Location_Master; source corroboration
+543,ORD1660,City,Bangalore,Bengaluru,R07 City and state agree; map region from master,Location_Master; source corroboration
+547,ORD1896,ROW,Exact repeated record,Excluded,R01 exact duplicate,Raw_Sales identical row
+548,ORD1447,Order_Date,09/11/2024,2024-11-09,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+550,ORD1128,Quantity,7 units,7,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+551,ORD1117,Sales_Rep,Anita Nair,Anita Nair,R06 approved rep,Employees
+570,ORD1521,Sales_Rep,  Sneha Kapoor ,Sneha Kapoor,R06 approved rep,Employees
+574,ORD1295,Unit_Price,N/A,9800,R03 verified correction,Order_Review
+575,ORD1971,City,  Chennai ,Chennai,R07 City and state agree; map region from master,Location_Master; source corroboration
+577,ORD1061,Category,FURNITURE,Furniture,R05 category mapping,Product_Master
+579,ORD2161,Order_Date,31/02/2025,2025-08-27,R03 verified correction,Order_Review
+583,ORD1646,City,  Bengaluru ,Bengaluru,R07 City and state agree; map region from master,Location_Master; source corroboration
+588,ORD1655,Customer_Name, Priya Electronics  ,Priya Electronics,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+591,ORD1864,City,,Bhubaneswar,R07 State and region agree; unique city in case-study master,Location_Master; source corroboration
+592,ORD1235,Unit_Price,"INR 1,05,250",105250.0,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+597,ORD2336,ROW,Exact repeated record,Excluded,R01 exact duplicate,Raw_Sales identical row
+598,ORD2109,Quantity,-1,1,R03 verified correction,Order_Review
+599,ORD2351,Region,  South ,South,R07 City and state agree; map region from master,Location_Master; source corroboration
+603,ORD1082,Unit_Price,"₹4,450",4450.0,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+606,ORD2436,Discount_%,125,5,R03 verified correction,Order_Review
+607,ORD1182,City,,Patna,R07 State and region agree; unique city in case-study master,Location_Master; source corroboration
+624,ORD1135,Category,,Furniture,R05 category mapping,Product_Master
+625,ORD2002,Quantity,,2,R03 verified correction,Order_Review
+638,ORD1445,Customer_Name,  City Electronics ,City Electronics,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+642,ORD1987,City,,Kochi,R07 State and region agree; unique city in case-study master,Location_Master; source corroboration
+646,ORD1376,Discount_%,15%,15.0,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+647,ORD1764,Quantity,-8,8,R03 verified correction,Order_Review
+656,ORD1465,Category,,Electronics,R05 category mapping,Product_Master
+657,ORD1308,ROW,Exact repeated record,Excluded,R01 exact duplicate,Raw_Sales identical row
+661,ORD1173,Discount_%,0.05,5.0,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+662,ORD2366,ROW,Exact repeated record,Excluded,R01 exact duplicate,Raw_Sales identical row
+663,ORD2307,Customer_Name, Alpha Retail  ,Alpha Retail,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+667,ORD1648,Sales_Rep, Sneha Kapoor  ,Sneha Kapoor,R06 approved rep,Employees
+674,ORD1587,State, Tamil Nadu  ,Tamil Nadu,R07 City and state agree; map region from master,Location_Master; source corroboration
+677,ORD2075,Category,Electroncs,Electronics,R05 category mapping,Product_Master
+680,ORD1843,Order_Date,31/02/2025,2025-04-29,R03 verified correction,Order_Review
+689,ORD2122,Unit_Price,N/A,9950,R03 verified correction,Order_Review
+691,ORD1179,Order_Date,25/08/2024,2024-08-25,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+692,ORD1593,Region,  North ,North,R07 City and state agree; map region from master,Location_Master; source corroboration
+693,ORD2160,Unit_Price,0,9300,R03 verified correction,Order_Review
+698,ORD1395,Quantity,,9,R03 verified correction,Order_Review
+704,ORD2147,State,  Bihar ,Bihar,R07 City and state agree; map region from master,Location_Master; source corroboration
+710,ORD2344,Region,North,West,R07 City and state agree; map region from master,Location_Master; source corroboration
+715,ORD1274,State,Delhi,Bihar,R07 City and region agree; conflicting state corrected from master,Location_Master; source corroboration
+716,ORD2010,Unit_Price,N/A,10900,R03 verified correction,Order_Review
+718,ORD2027,Region,East,South,R07 City and state agree; map region from master,Location_Master; source corroboration
+719,ORD1322,Unit_Price,N/A,44950,R03 verified correction,Order_Review
+737,ORD2290,ROW,Exact repeated record,Excluded,R01 exact duplicate,Raw_Sales identical row
+738,ORD2059,Quantity,,9,R03 verified correction,Order_Review
+739,ORD1766,State,,West Bengal,R07 City and region agree; fill missing state,Location_Master; source corroboration
+740,ORD1315,State,,Assam,R07 City and region agree; fill missing state,Location_Master; source corroboration
+741,ORD1852,ROW,Exact repeated record,Excluded,R01 exact duplicate,Raw_Sales identical row
+743,ORD1590,State,,Gujarat,R07 City and region agree; fill missing state,Location_Master; source corroboration
+751,ORD2389,Category,,Electronics,R05 category mapping,Product_Master
+759,ORD1921,Unit_Price,"₹5,450",5450.0,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+761,ord2157,Order_ID,ord2157,ORD2157,R02 normalize ID,Raw_Sales
+766,ORD2294,ROW,Exact repeated record,Excluded,R01 exact duplicate,Raw_Sales identical row
+767,ORD2225,Order_Date,14-Apr-2025,2025-04-14,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+768,ORD2302,Category,,Appliances,R05 category mapping,Product_Master
+769,ORD1555,Quantity,4 units,4,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+774,ORD1331,State,GJ,Gujarat,R07 City and state agree; map region from master,Location_Master; source corroboration
+781,ORD2212,Unit_Price,"₹2,600",2600.0,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+786,ORD1596,Category,Electroncs,Electronics,R05 category mapping,Product_Master
+787,ORD1606,Sales_Rep,Arjun Patel,Arjun Patel,R06 approved rep,Employees
+791,ORD1673,Discount_%,0.05,5.0,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+792,ORD1797,State,PB,Punjab,R07 City and state agree; map region from master,Location_Master; source corroboration
+796,ORD2154,Quantity,6 units,6,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+801,ORD2053,ROW,Exact repeated record,Excluded,R01 exact duplicate,Raw_Sales identical row
+803,ORD1968,Discount_%,18%,18.0,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+809,ORD1742,Category,Electroncs,Electronics,R05 category mapping,Product_Master
+811,ORD1476,Category,ELECTRONICS,Electronics,R05 category mapping,Product_Master
+817,ORD1581,Unit_Price,N/A,7300,R03 verified correction,Order_Review
+818,ORD2395,Order_Date,07/01/2025,2025-01-07,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+820,ord1572,Order_ID,ord1572,ORD1572,R02 normalize ID,Raw_Sales
+822,ORD1453,Customer_Name,,Prime Tech,R03 verified correction,Order_Review
+823,ORD1185,Quantity,,9,R03 verified correction,Order_Review
+829,ORD1903,Order_Date,26-Nov-2025,2025-11-26,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+830,ORD2143,State,KL,Kerala,R07 City and state agree; map region from master,Location_Master; source corroboration
+832,ORD1889,Customer_Name,,Green Retail,R03 verified correction,Order_Review
+837,ORD2153,City,Ahemdabad,Ahmedabad,R07 City and state agree; map region from master,Location_Master; source corroboration
+839,ORD1097,Sales_Rep,Rahul Sharma,Rahul Sharma,R06 approved rep,Employees
+843,ORD1116,State,Delhi,Assam,R07 City and region agree; conflicting state corrected from master,Location_Master; source corroboration
+845,ORD2399,Order_Date,,2025-02-23,R03 verified correction,Order_Review
+846,ORD2335,ROW,Exact repeated record,Excluded,R01 exact duplicate,Raw_Sales identical row
+847,ORD1680,Discount_%,18%,18.0,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+849,ORD2357,Discount_%,5%,5.0,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+858,ORD1554,City,Panjim,Panaji,R07 City and state agree; map region from master,Location_Master; source corroboration
+861,ORD2222,Order_Date,17/02/2025,2025-02-17,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+862,ord1579,Order_ID,ord1579,ORD1579,R02 normalize ID,Raw_Sales
+868,ORD2396,Unit_Price,0,8700,R03 verified correction,Order_Review
+870,ORD1762,State,  Telangana ,Telangana,R07 City and state agree; map region from master,Location_Master; source corroboration
+885,ORD1399,Unit_Price,N/A,42900,R03 verified correction,Order_Review
+887,ORD1287,Customer_Name,Interior	Hub,Interior Hub,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+895,ORD1912,Region,East,South,R07 City and state agree; map region from master,Location_Master; source corroboration
+896,ORD1144,Order_Date,,2024-04-05,R03 verified correction,Order_Review
+897,ORD1721,City,,Patna,R07 State and region agree; unique city in case-study master,Location_Master; source corroboration
+899,ORD1103,Unit_Price,N/A,2550,R03 verified correction,Order_Review
+901,ORD1155,Discount_%,0.1,10.0,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+905,ORD1343,Order_Date,17-Sep-2024,2024-09-17,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+910,ORD1826,Discount_%,-,3,R03 verified correction,Order_Review
+911,ORD1289,Category,Electroncs,Electronics,R05 category mapping,Product_Master
+913,ORD1409,Order_Date,2024-03-01,2024-03-01,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+918,ORD1193,Unit_Price,N/A,3350,R03 verified correction,Order_Review
+926,ORD1642,Unit_Price,"INR 22,350",22350.0,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+930,ORD2484,Unit_Price,"₹1,150",1150.0,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+936,ORD1600,Discount_%,125,5,R03 verified correction,Order_Review
+938,ORD2046,City,Madras,Chennai,R07 City and state agree; map region from master,Location_Master; source corroboration
+941,ORD1738,Discount_%,7%,7.0,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+943,ORD2132,Order_Date,2025-06-01,2025-06-01,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+948,ORD1281,City,INDORE,Indore,R07 City and state agree; map region from master,Location_Master; source corroboration
+951,ORD1676,Region,WEST,West,R07 City and state agree; map region from master,Location_Master; source corroboration
+960,ORD1965,State,GJ,Gujarat,R07 City and state agree; map region from master,Location_Master; source corroboration
+962,ORD2226,Discount_%,5%,5.0,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+969,ORD2365,State,RJ,Rajasthan,R07 City and state agree; map region from master,Location_Master; source corroboration
+979,ORD1434,State,,Kerala,R07 City and region agree; fill missing state,Location_Master; source corroboration
+982, ord1374 ,Order_ID, ord1374 ,ORD1374,R02 normalize ID,Raw_Sales
+985,ORD2052,City,,Lucknow,R07 State and region agree; unique city in case-study master,Location_Master; source corroboration
+991,ORD1622,Order_Date,31/02/2025,2024-10-10,R03 verified correction,Order_Review
+997,ORD1265,Category,Electroncs,Electronics,R05 category mapping,Product_Master
+1000,ORD1231,Discount_%,0.15,15.0,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+1008,ORD1691,Category,,Electronics,R05 category mapping,Product_Master
+1009,ORD1450,Customer_Name,,East Electronics,R03 verified correction,Order_Review
+1012,ORD1825,Quantity,2 units,2,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+1015,ORD1601,ROW,Exact repeated record,Excluded,R01 exact duplicate,Raw_Sales identical row
+1017,ORD1705,Unit_Price,"INR 15,650",15650.0,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+1020,ORD1887,Order_Date,20-May-2025,2025-05-20,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+1021,ORD1217,Region,West,East,R07 City and state agree; map region from master,Location_Master; source corroboration
+1023,ORD2429,State,DELHI,Delhi,R07 City and state agree; map region from master,Location_Master; source corroboration
+1024,ORD1651,City, Kochi  ,Kochi,R07 City and state agree; map region from master,Location_Master; source corroboration
+1026,ORD2253,Customer_Name,  Smart Kitchen ,Smart Kitchen,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+1038,ORD1444,Order_Date,2024-12-30,2024-12-30,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+1039,ORD1519,City,MUMBAI,Mumbai,R07 City and state agree; map region from master,Location_Master; source corroboration
+1043,ORD1591,State,Delhi,Gujarat,R07 City and region agree; conflicting state corrected from master,Location_Master; source corroboration
+1044,ORD2460,State,,Goa,R07 City and region agree; fill missing state,Location_Master; source corroboration
+1048,ORD1822,Customer_Name,Future	Tech,Future Tech,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+1052,ORD1353,ROW,Exact repeated record,Excluded,R01 exact duplicate,Raw_Sales identical row
+1056,ORD1351,Unit_Price,"INR 18,550",18550.0,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+1059,ORD1414,Order_Date,2024-03-23,2024-03-23,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+1068,ORD2427,Order_Date,01/10/2025,2025-10-01,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+1070,ORD2321,Discount_%,0.08,8.0,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+1071,ORD2277,Order_Date,18-Feb-2025,2025-02-18,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+1072,ORD2301,State,AS,Assam,R07 City and state agree; map region from master,Location_Master; source corroboration
+1073,ORD2380,Discount_%,10%,10.0,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+1077,ORD2215,Category,,Electronics,R05 category mapping,Product_Master
+1081,ORD2458,Quantity,1 pcs,1,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+1083,ORD1404,Order_Date,08/11/2024,2024-11-08,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+1085,ORD2410,Category,Appliences,Appliances,R05 category mapping,Product_Master
+1086,ORD1530,State,,Kerala,R07 City and region agree; fill missing state,Location_Master; source corroboration
+1087,ORD1784,Discount_%,3%,3.0,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+1090,ORD2373,Discount_%,10%,10.0,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+1095,ORD2462,City,Cochin,Kochi,R07 City and state agree; map region from master,Location_Master; source corroboration
+1100,ORD1534,Discount_%,0%,0.0,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+1101,ORD2464,State,,Uttar Pradesh,R07 City and region agree; fill missing state,Location_Master; source corroboration
+1109,ORD1531,Unit_Price,"INR 9,900",9900.0,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+1111,ORD1355,City,Bhubaneshwar,Bhubaneswar,R07 City and state agree; map region from master,Location_Master; source corroboration
+1113,ORD2162,City,,Indore,R07 State and region agree; unique city in case-study master,Location_Master; source corroboration
+1125,ORD1535,Unit_Price,"₹9,250",9250.0,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+1128,ORD1709,Discount_%,0.12,12.0,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+1130,ORD1279,State,,Delhi,R07 City and region agree; fill missing state,Location_Master; source corroboration
+1131,ORD1134,Discount_%,0.03,3.0,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+1132,ORD2447,Order_Date,31/02/2025,2025-06-13,R03 verified correction,Order_Review
+1134,ORD1944,Quantity,9 pcs,9,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+1136,ORD1482,City,Cochin,Kochi,R07 City and state agree; map region from master,Location_Master; source corroboration
+1137,ORD1769,Unit_Price,"₹16,050",16050.0,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+1144,ORD2022,State,KL,Kerala,R07 City and state agree; map region from master,Location_Master; source corroboration
+1145,ORD1888,Customer_Name,,Tech Hub,R03 verified correction,Order_Review
+1147,ORD1686,Discount_%,0.12,12.0,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+1149,ORD1576,Region,East,South,R07 City and state agree; map region from master,Location_Master; source corroboration
+1150,ORD1663,Unit_Price,"₹37,450",37450.0,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+1155,ORD1713,Discount_%,8%,8.0,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+1158,ORD1320,Unit_Price,"₹2,950",2950.0,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+1160,ORD2207,Order_Date,2025-05-09,2025-05-09,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+1161,ORD1585,Discount_%,125,15,R03 verified correction,Order_Review
+1162,ORD2375,ROW,Exact repeated record,Excluded,R01 exact duplicate,Raw_Sales identical row
+1163,ORD1603,City,Bangalore,Bengaluru,R07 City and state agree; map region from master,Location_Master; source corroboration
+1165,ORD1195,Order_Date,31/02/2025,2024-11-22,R03 verified correction,Order_Review
+1166,ORD1807,Category,Furnture,Furniture,R05 category mapping,Product_Master
+1169,ORD2237,City,,Indore,R07 State and region agree; unique city in case-study master,Location_Master; source corroboration
+1175,ORD1435,Discount_%,-,3,R03 verified correction,Order_Review
+1178,ORD2262,ROW,Exact repeated record,Excluded,R01 exact duplicate,Raw_Sales identical row
+1181,ORD1359,Quantity,,8,R03 verified correction,Order_Review
+1183,ORD1871,Sales_Rep,Arjun Patel,Arjun Patel,R06 approved rep,Employees
+1190,ORD1433,Order_Date,2024-09-17,2024-09-17,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+1193,ORD1150,Discount_%,0.15,15.0,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+1194,ORD1831,State,,Uttar Pradesh,R07 City and region agree; fill missing state,Location_Master; source corroboration
+1197,ORD2491,Discount_%,0%,0.0,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+1201,ORD1259,Discount_%,5%,5.0,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+1202,ORD1306,State,,Delhi,R07 City and region agree; fill missing state,Location_Master; source corroboration
+1203,ORD1165,Category,,Furniture,R05 category mapping,Product_Master
+1205,ORD2317,City,Panjim,Panaji,R07 City and state agree; map region from master,Location_Master; source corroboration
+1206,ORD1382,Unit_Price,N/A,38050,R03 verified correction,Order_Review
+1208,ORD2184,City,Ahemdabad,Ahmedabad,R07 City and state agree; map region from master,Location_Master; source corroboration
+1213,ORD1058,Unit_Price,"INR 7,150",7150.0,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+1219,ORD1388,Unit_Price,"INR 1,500",1500.0,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+1220,ORD1849,ROW,Exact repeated record,Excluded,R01 exact duplicate,Raw_Sales identical row
+1229,ORD2261,ROW,Exact repeated record,Excluded,R01 exact duplicate,Raw_Sales identical row
+1231,ORD1752,Category,FURNITURE,Furniture,R05 category mapping,Product_Master
+1232,ORD1052,Region, West  ,West,R07 City and state agree; map region from master,Location_Master; source corroboration
+1233,ORD1759,Quantity,4 pcs,4,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+1240,ORD1302,State,Delhi,Gujarat,R07 City and region agree; conflicting state corrected from master,Location_Master; source corroboration
+1244,ORD2432,Region, West  ,West,R07 City and state agree; map region from master,Location_Master; source corroboration
+1247,ORD1233,Order_Date,31/02/2025,2024-10-19,R03 verified correction,Order_Review
+1249,ORD1216,Quantity,-3,3,R03 verified correction,Order_Review
+1252,ORD2330,State,,Karnataka,R07 City and region agree; fill missing state,Location_Master; source corroboration
+1254,ORD2176,Region,East,South,R07 City and state agree; map region from master,Location_Master; source corroboration
+1259,ORD1956,ROW,Exact repeated record,Excluded,R01 exact duplicate,Raw_Sales identical row
+1263,ORD1067,ROW,Exact repeated record,Excluded,R01 exact duplicate,Raw_Sales identical row
+1271,ORD1925,Quantity,-1,1,R03 verified correction,Order_Review
+1274,ORD1232,ROW,Exact repeated record,Excluded,R01 exact duplicate,Raw_Sales identical row
+1276,ORD2026,Category,,Appliances,R05 category mapping,Product_Master
+1278,ORD1525,City,,Bengaluru,R07 State and region agree; unique city in case-study master,Location_Master; source corroboration
+1279,ORD1159,City,,Chennai,R07 State and region agree; unique city in case-study master,Location_Master; source corroboration
+1282,ORD2005,Customer_Name,,Kitchen Style,R03 verified correction,Order_Review
+1283,ORD1639,Category,,Electronics,R05 category mapping,Product_Master
+1292,ORD1972,ROW,Exact repeated record,Excluded,R01 exact duplicate,Raw_Sales identical row
+1296,ORD1439,Sales_Rep,sneha kapoor,Sneha Kapoor,R06 approved rep,Employees
+1299,ORD1280,Region, East  ,East,R07 City and state agree; map region from master,Location_Master; source corroboration
+1300,ORD1607,Discount_%,-,3,R03 verified correction,Order_Review
+1302,ORD1510,City,,Ludhiana,R07 State and region agree; unique city in case-study master,Location_Master; source corroboration
+1310,ORD2370,ROW,Exact repeated record,Excluded,R01 exact duplicate,Raw_Sales identical row
+1311,ORD1962,Category,Electroncs,Electronics,R05 category mapping,Product_Master
+1313,ORD2195,Customer_Name,,City Electronics,R03 verified correction,Order_Review
+1316,ORD1296,ROW,Exact repeated record,Excluded,R01 exact duplicate,Raw_Sales identical row
+1321,ORD2197,Quantity,6 pcs,6,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+1322,ORD2421,Unit_Price,0,3500,R03 verified correction,Order_Review
+1325,ord1712,Order_ID,ord1712,ORD1712,R02 normalize ID,Raw_Sales
+1327,ORD2371,Sales_Rep, Sneha Kapoor  ,Sneha Kapoor,R06 approved rep,Employees
+1338,ORD1197,State,bihar,Bihar,R07 City and state agree; map region from master,Location_Master; source corroboration
+1344,ORD2486,ROW,Exact repeated record,Excluded,R01 exact duplicate,Raw_Sales identical row
+1345,ORD1917,Order_Date,2025-08-23,2025-08-23,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+1352,ORD1688,Discount_%,0.05,5.0,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+1353,ORD1310,State,,Rajasthan,R07 City and region agree; fill missing state,Location_Master; source corroboration
+1359,ORD1505,Unit_Price,0,31600,R03 verified correction,Order_Review
+1367,ORD1055,State,TS,Telangana,R07 City and state agree; map region from master,Location_Master; source corroboration
+1368,ORD1385,Discount_%,-,5,R03 verified correction,Order_Review
+1370,ORD1744,Unit_Price,0,9650,R03 verified correction,Order_Review
+1372,ORD1218,ROW,Exact repeated record,Excluded,R01 exact duplicate,Raw_Sales identical row
+1374,ORD1633,State, Tamil Nadu  ,Tamil Nadu,R07 City and state agree; map region from master,Location_Master; source corroboration
+1376,ORD1214,State,rajasthan,Rajasthan,R07 City and state agree; map region from master,Location_Master; source corroboration
+1377,ORD2139,Sales_Rep,  Anita Nair ,Anita Nair,R06 approved rep,Employees
+1378,ORD1683,State,,Karnataka,R07 City and region agree; fill missing state,Location_Master; source corroboration
+1383,ORD1638,Discount_%,0%,0.0,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+1388,ORD1796,Discount_%,-,10,R03 verified correction,Order_Review
+1389,ORD1707,Order_Date,29-Mar-2025,2025-03-29,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+1390,ORD2244,City,Madras,Chennai,R07 City and state agree; map region from master,Location_Master; source corroboration
+1393,ORD1426,ROW,Exact repeated record,Excluded,R01 exact duplicate,Raw_Sales identical row
+1395,ORD1544,Order_Date,24/11/2024,2024-11-24,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+1397,ORD2001,ROW,Exact repeated record,Excluded,R01 exact duplicate,Raw_Sales identical row
+1398,ORD1410,ROW,Exact repeated record,Excluded,R01 exact duplicate,Raw_Sales identical row
+1399,ORD2107,Category,Electroncs,Electronics,R05 category mapping,Product_Master
+1401,ORD2069,Order_Date,,2025-09-01,R03 verified correction,Order_Review
+1403,ORD1613,Quantity,8 units,8,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+1404,ORD1913,State,KL,Kerala,R07 City and state agree; map region from master,Location_Master; source corroboration
+1408,ORD1294,Quantity,4 units,4,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+1411,ORD2402,ROW,Exact repeated record,Excluded,R01 exact duplicate,Raw_Sales identical row
+1413,ORD2145,City,Calcutta,Kolkata,R07 City and state agree; map region from master,Location_Master; source corroboration
+1422,ORD1967,Region,east,East,R07 City and state agree; map region from master,Location_Master; source corroboration
+1423,ORD2064,City,,Bengaluru,R07 State and region agree; unique city in case-study master,Location_Master; source corroboration
+1425,ORD2093,City,,Indore,R07 State and region agree; unique city in case-study master,Location_Master; source corroboration
+1427, ord1865 ,Order_ID, ord1865 ,ORD1865,R02 normalize ID,Raw_Sales
+1428,ORD1066,ROW,Exact repeated record,Excluded,R01 exact duplicate,Raw_Sales identical row
+1429,ORD2011,Discount_%,-,7,R03 verified correction,Order_Review
+1436,ORD2231,Quantity,4 pcs,4,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+1437,ORD1902,Region,north,North,R07 City and state agree; map region from master,Location_Master; source corroboration
+1438,ORD1910,Discount_%,125,5,R03 verified correction,Order_Review
+1442,ORD2298,Region,north,North,R07 City and state agree; map region from master,Location_Master; source corroboration
+1449,ORD1994,Sales_Rep,anita nair,Anita Nair,R06 approved rep,Employees
+1453,ORD2012,State,AS,Assam,R07 City and state agree; map region from master,Location_Master; source corroboration
+1458,ORD1478,Quantity,9 units,9,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+1460,ord1184,Order_ID,ord1184,ORD1184,R02 normalize ID,Raw_Sales
+1467,ORD1054,Category,Electroncs,Electronics,R05 category mapping,Product_Master
+1470,ORD2057,Quantity,-1,1,R03 verified correction,Order_Review
+1471,ORD1129,ROW,Exact repeated record,Excluded,R01 exact duplicate,Raw_Sales identical row
+1473,ORD1258,Customer_Name,,Alpha Retail,R03 verified correction,Order_Review
+1478,ORD1969,Unit_Price,"₹12,900",12900.0,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+1479,ORD2124,ROW,Exact repeated record,Excluded,R01 exact duplicate,Raw_Sales identical row
+1481,ORD2051,Unit_Price,N/A,22400,R03 verified correction,Order_Review
+1482,ORD1492,Quantity,,4,R03 verified correction,Order_Review
+1483,ORD1948,State,karnataka,Karnataka,R07 City and state agree; map region from master,Location_Master; source corroboration
+1485,ORD2345,ROW,Exact repeated record,Excluded,R01 exact duplicate,Raw_Sales identical row
+1486,ORD1201,State,TELANGANA,Telangana,R07 City and state agree; map region from master,Location_Master; source corroboration
+1490,ORD2192,Quantity,,3,R03 verified correction,Order_Review
+1491,ORD2433,Category,Furnture,Furniture,R05 category mapping,Product_Master
+1493,ORD2227,Category,,Furniture,R05 category mapping,Product_Master
+1494,ORD1456,ROW,Exact repeated record,Excluded,R01 exact duplicate,Raw_Sales identical row
+1498,ORD2024,Quantity,,1,R03 verified correction,Order_Review
+1500,ORD1249,Discount_%,10%,10.0,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+1503,ORD1890,ROW,Exact repeated record,Excluded,R01 exact duplicate,Raw_Sales identical row
+1506,ORD2324,ROW,Exact repeated record,Excluded,R01 exact duplicate,Raw_Sales identical row
+1508,ORD1595,Region,EAST,East,R07 City and state agree; map region from master,Location_Master; source corroboration
+1509,ORD1886,Discount_%,12%,12.0,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+1510,ORD2156,Category,Appliences,Appliances,R05 category mapping,Product_Master
+1512,ORD2306,ROW,Exact repeated record,Excluded,R01 exact duplicate,Raw_Sales identical row
+1513,ORD1959,Discount_%,0.07,7.0,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+1514,ORD2035,ROW,Exact repeated record,Excluded,R01 exact duplicate,Raw_Sales identical row
+1518,ORD1467,Order_Date,06-Oct-2024,2024-10-06,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+1522,ORD1667,Customer_Name, Office Point  ,Office Point,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+1525,ORD1202,Order_Date,2024-09-15,2024-09-15,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+1528,ORD1180,Unit_Price,"INR 4,650",4650.0,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+1529,ORD2285,ROW,Exact repeated record,Excluded,R01 exact duplicate,Raw_Sales identical row
+1532,ORD1108,Quantity,1 pcs,1,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+1533, ord1542 ,Order_ID, ord1542 ,ORD1542,R02 normalize ID,Raw_Sales
+1534,ORD2378,Quantity,9 units,9,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+1536,ORD1790,ROW,Exact repeated record,Excluded,R01 exact duplicate,Raw_Sales identical row
+1538,ORD1835,ROW,Exact repeated record,Excluded,R01 exact duplicate,Raw_Sales identical row
+1542,ORD1257,ROW,Exact repeated record,Excluded,R01 exact duplicate,Raw_Sales identical row
+1543,ORD2220,Discount_%,0.1,10.0,R04 normalize type / whitespace,Raw_Sales; case-study conversion rules
+1545,ORD2400,State,Delhi,Gujarat,R07 City and region agree; conflicting state corrected from master,Location_Master; source corroboration
+1550,ORD1793,Quantity,,6,R03 verified correction,Order_Review
+1551,ORD1724,ROW,Exact repeated record,Excluded,R01 exact duplicate,Raw_Sales identical row
