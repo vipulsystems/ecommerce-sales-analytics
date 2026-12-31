@@ -1,0 +1,4 @@
+﻿Source_Excel_Row,Order_ID,Exception,Raw_Region,Raw_State,Raw_City,Potential_Net_Sales_INR,Status,Next_Action
+821,ORD2331,Unresolved conflicting geography,North,Delhi,Lucknow,60300.0,Open,Project lead / data owner confirmation required
+884,ORD1245,Unresolved conflicting geography,North,Delhi,Lucknow,45560.0,Open,Project lead / data owner confirmation required
+1187,ORD1324,Unresolved conflicting geography,North,Delhi,Ludhiana,88655.0,Open,Project lead / data owner confirmation required

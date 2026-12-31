@@ -1,0 +1,9 @@
+﻿Requirement,Deliverable,Reference evidence,Acceptance status
+BR-01,CleanSales table,Cleaning log + source reconciliation,3 held; disposition pending
+BR-02,Five KPI cards,"Independent reconciliation, filter test cases",Engine passed
+BR-03,Monthly sales trend,Analysis months and dashboard,Engine passed; desktop UAT pending
+BR-04,Regional/state charts,Analysis and ranked states,Render verified; desktop UAT pending
+BR-05,Category/product charts,Analysis and ranked products,Render verified; desktop UAT pending
+BR-06,Four dropdowns,Nine engine filter cases,Engine passed; desktop UI pending
+BR-07,Single page dashboard,"Preview, landscape print setting",Print Preview pending
+BR-08,Management report,Evidence-backed findings and limitations,Human review pending
