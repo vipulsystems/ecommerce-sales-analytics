@@ -145,6 +145,8 @@ ecommerce-sales-analytics/
 
 Project execution is tracked through [13 live GitHub issues](https://github.com/vipulsystems/ecommerce-sales-analytics/issues), including the 12 work packages and a separate data-quality exception issue. The [issue register](workflow/GitHub_Issues.md), [project board template](workflow/Project_Board.csv), [project control plan](workflow/Project_Control.md) and [change log](workflow/CHANGELOG.md) provide the planning baseline. Analyst assignments, desktop UAT, pull request review and formal business acceptance remain pending.
 
+**GitHub Projects:** [Delivery board setup guide](workflow/GITHUB_PROJECT_SETUP.md) · [Automated provisioning script](workflow/setup_github_project.py). The script is ready to provision the real Projects V2 workspace through an authorized GitHub CLI session; see the setup guide for activation and verification.
+
 ## Getting started
 
 1. Download or clone this repository.
