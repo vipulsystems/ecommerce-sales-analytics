@@ -95,7 +95,7 @@ def rest_list(path, params=""):
         page += 1
 
 def gql(query, **variables):
-    out = gh("api", "--hostname", "github.com", "graphql", "--input", "-",
+    out = gh("api", "--hostname", "github.com", "-X", "POST", "graphql", "--input", "-",
              payload={"query": query, "variables": variables})
     if not isinstance(out, dict) or out.get("errors"):
         raise SetupError(f"GraphQL error: {out.get('errors') if isinstance(out, dict) else out}")
