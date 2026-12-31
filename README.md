@@ -143,7 +143,7 @@ ecommerce-sales-analytics/
 └── README.md
 ```
 
-Project management is supported through a [12-task issue register](workflow/GitHub_Issues.md), [project board template](workflow/Project_Board.csv), [project control plan](workflow/Project_Control.md) and [change log](workflow/CHANGELOG.md). These are project-planning artifacts; they do not imply that GitHub issues or pull requests have already been created or approved.
+Project execution is tracked through [13 live GitHub issues](https://github.com/vipulsystems/ecommerce-sales-analytics/issues), including the 12 work packages and a separate data-quality exception issue. The [issue register](workflow/GitHub_Issues.md), [project board template](workflow/Project_Board.csv), [project control plan](workflow/Project_Control.md) and [change log](workflow/CHANGELOG.md) provide the planning baseline. Analyst assignments, desktop UAT, pull request review and formal business acceptance remain pending.
 
 ## Getting started
 
