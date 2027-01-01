@@ -22,5 +22,5 @@ Create private or public repository only as appropriate; classroom files are sim
     git push -u origin feature/data-audit
 
 Create PR, link actual issue #, and request review. After reviewed merge: git switch main, git pull, create the next branch.
-Board statuses: Backlog, Ready, In progress, In review, Done; add Blocked label. Use Project_Board.csv as task reference; create live issues separately. Assign actual owner and dates at kickoff. Do not fabricate GitHub actions or approval.
+Board statuses: Backlog, Ready, In progress, In review, Blocked, Done. Use [Delivery Board](https://github.com/users/vipulsystems/projects/4) for live work; Project_Board.csv is a planning baseline. The 13 live issues are grouped across five milestones. Assign actual owner and dates at kickoff. Do not fabricate GitHub actions or approval.
 Change control: document requested change, affected BR/AC, impact, authorization, linked issue. Never silently change revenue definition or source corrections. Escalate unresolved exceptions.
