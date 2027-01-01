@@ -145,7 +145,7 @@ ecommerce-sales-analytics/
 
 Project execution is tracked through [13 live GitHub issues](https://github.com/vipulsystems/ecommerce-sales-analytics/issues), including the 12 work packages and a separate data-quality exception issue. The [issue register](workflow/GitHub_Issues.md), [project board template](workflow/Project_Board.csv), [project control plan](workflow/Project_Control.md) and [change log](workflow/CHANGELOG.md) provide the planning baseline. Analyst assignments, desktop UAT, pull request review and formal business acceptance remain pending.
 
-**GitHub Projects:** [Delivery board setup guide](workflow/GITHUB_PROJECT_SETUP.md) · [Automated provisioning script](workflow/setup_github_project.py). The script is ready to provision the real Projects V2 workspace through an authorized GitHub CLI session; see the setup guide for activation and verification.
+**GitHub Projects:** [Live Delivery Board](https://github.com/users/vipulsystems/projects/4) · [Delivery milestones](https://github.com/vipulsystems/ecommerce-sales-analytics/milestones) · [Issue labels](https://github.com/vipulsystems/ecommerce-sales-analytics/labels). The board contains all 13 issues, with phase milestones, P1/P2 priorities, and a six-stage Kanban workflow (Backlog, Ready, In progress, In review, Blocked, Done). The [setup guide](workflow/GITHUB_PROJECT_SETUP.md) and [provisioning script](workflow/setup_github_project.py) are retained for reference; do not rerun provisioning for the existing board.
 
 ## Getting started
 
