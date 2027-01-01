@@ -1,6 +1,6 @@
 # GitHub Projects — Delivery Setup
 
-The repository already has **13 live issues**. The project provisioning script connects those existing issues to GitHub Projects V2; it does not create duplicate issues or imply that the supplied training case has been reviewed or approved.
+The repository now has a [live Delivery Board](https://github.com/users/vipulsystems/projects/4) with all **13 live issues**, 5 milestones, priorities and a six-stage Kanban. No provisioning is needed for this board. The script below is an optional reference for a new repository or recovery; it does not imply that the supplied training case has been reviewed or approved.
 
 ## One-time installation and authentication (Windows)
 
@@ -20,7 +20,7 @@ gh auth status
 
 Do not paste credentials or personal access tokens into files, Git, or chat.
 
-## Provision the live project
+## Optional provisioning for a new setup
 
 From the local repository root, pull the latest changes and inspect the plan before applying it.
 
@@ -45,7 +45,7 @@ The output prints the actual project URL and verifies how many of the 13 intende
 | Blocked | An obstacle prevents progress; add a comment explaining the blocker. |
 | Done | Evidence is reviewed and the acceptance criteria are satisfied. |
 
-The board provisions five milestones, P1/P2 priority, phase labels, project fields, a native delivery Kanban, master work register, P1 view, review queue, and native issue dependencies when supported by the authenticated API. If the view API is unavailable, create the views in the project UI using the layout menu.
+The live board has five views: Delivery Kanban, Priority board, Team items, Roadmap and My items. Five milestones, P1/P2 project priorities and phase labels are assigned to all 13 issues. Dependencies are documented in the issue bodies; native dependency relations are not confirmed.
 
 | Milestone | Exit condition |
 | --- | --- |
@@ -59,7 +59,7 @@ Dates and owners are intentionally not invented. Assign actual students or contr
 
 ### Instructor demonstration
 
-1. Open the project URL printed by the script. Select **Delivery Kanban**.
+1. Open the [live Delivery Board](https://github.com/users/vipulsystems/projects/4). Select **Delivery Kanban**.
 2. Assign a real analyst to a Ready issue; move it to In Progress.
 3. Create a feature branch and commit the task evidence with the issue reference.
 4. Link the pull request and move the issue into In Review.
@@ -68,6 +68,6 @@ Dates and owners are intentionally not invented. Assign actual students or contr
 
 ### Change control and safe reruns
 
-Run the same script again to reuse the matching project and existing issues, labels, fields and milestones. It leaves existing item status, priority, phase, assignees and closed/open state unchanged. It does not delete, close, or merge anything. Review any warnings; if a native dependency request is unavailable, the issue-body dependency links remain usable. The setup script was syntax checked and dry-run tested; the live authenticated GraphQL/REST operations must be verified in your account after execution.
+Run the same script again to reuse the matching project and existing issues, labels, fields and milestones. It leaves existing item status, priority, phase, assignees and closed/open state unchanged. It does not delete, close, or merge anything. Review any warnings; if a native dependency request is unavailable, the issue-body dependency links remain usable. The setup script was syntax checked and dry-run tested. The existing board was created and verified through GitHub's UI, and issue labels and milestone assignments were verified through authenticated GitHub issue updates.
 
 Official reference: [GitHub CLI Projects](https://cli.github.com/manual/gh_project) and [GitHub Projects GraphQL reference](https://docs.github.com/en/graphql/reference/projects).
